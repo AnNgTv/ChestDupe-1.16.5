@@ -24,3 +24,7 @@ A lightweight Minecraft mod for Fabric 1.16.5 designed to automate chest item du
 ## ⚠️ Disclaimer
 
 This mod is for educational purposes. Using it on public servers may result in a ban. Use it responsibly and only on servers where you have permission.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
